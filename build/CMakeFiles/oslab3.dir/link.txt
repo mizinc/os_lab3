@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/oslab3.dir/src/main.c.o -o oslab3  -lrt 

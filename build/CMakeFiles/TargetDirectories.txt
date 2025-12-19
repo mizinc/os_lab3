@@ -1,0 +1,5 @@
+/home/huesos/os_lab_3/build/CMakeFiles/oslab3.dir
+/home/huesos/os_lab_3/build/CMakeFiles/child1.dir
+/home/huesos/os_lab_3/build/CMakeFiles/child2.dir
+/home/huesos/os_lab_3/build/CMakeFiles/edit_cache.dir
+/home/huesos/os_lab_3/build/CMakeFiles/rebuild_cache.dir
